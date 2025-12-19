@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Bike Name Input -->
+    <EditText
+        android:id="@+id/etBikeName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Bike Name"
+        android:inputType="text" />
+
+    <!-- Bike Type Input -->
+    <EditText
+        android:id="@+id/etBikeType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Bike Type"
+        android:inputType="text" />
+
+    <!-- Bike Model Input -->
+    <EditText
+        android:id="@+id/etBikeModel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Bike Model"
+        android:inputType="text" />
+
+    <!-- Bike Price Input -->
+    <EditText
+        android:id="@+id/etBikePrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Bike Price"
+        android:inputType="numberDecimal" />
+
+    <!-- Add Bike Button -->
+    <Button
+        android:id="@+id/btnAddBike"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Bike" />
+
+</LinearLayout>

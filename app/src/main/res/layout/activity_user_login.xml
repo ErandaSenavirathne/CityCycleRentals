@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/etUserUsername"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="User Username"
+            android:inputType="text"
+            android:layout_marginBottom="16dp"
+            android:minHeight="48dp"
+            android:padding="12dp"/>
+
+        <EditText
+            android:id="@+id/etUserPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="User Password"
+            android:inputType="textPassword"
+            android:layout_marginBottom="24dp"
+            android:minHeight="48dp"
+            android:padding="12dp"/>
+
+        <Button
+            android:id="@+id/btnUserLoginSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login as User"
+            android:backgroundTint="#44CC44"
+            android:textColor="@android:color/white"
+            android:minHeight="48dp"
+            android:padding="12dp"/>
+
+        <!-- Registration Link with Fixed Touch Target -->
+        <TextView
+            android:id="@+id/tvRegister"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="Don't have an account? Register now"
+            android:textColor="@android:color/black"
+            android:textSize="14sp"
+            android:onClick="onRegisterClick"
+            android:padding="12dp"
+            android:minHeight="48dp"
+            android:background="?android:attr/selectableItemBackground"/>
+
+        <Button
+            android:id="@+id/btnUserBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@android:color/darker_gray"
+            android:textColor="@android:color/white"
+            android:minHeight="48dp"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

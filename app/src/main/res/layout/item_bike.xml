@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="8dp"> <!-- Fixed margin attribute name -->
+
+    <TextView
+        android:id="@+id/tvBikeName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bike Name"
+        android:textSize="16sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvBikeType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bike Type"
+        android:textSize="14sp"/>
+
+    <TextView
+        android:id="@+id/tvBikePrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Price"
+        android:textSize="14sp"/>
+
+    <TextView
+        android:id="@+id/tvBikeModel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bike Model"
+        android:textSize="14sp"/>
+</LinearLayout>

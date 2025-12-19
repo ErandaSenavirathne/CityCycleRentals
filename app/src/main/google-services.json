@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707963981603",
+    "project_id": "citycyclerentals-8c230",
+    "storage_bucket": "citycyclerentals-8c230.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707963981603:android:c8639dd861747be703c696",
+        "android_client_info": {
+          "package_name": "com.example.citycyclerentals"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJyuyJ_ke1wWilZvBJbwqZgYogH75nLQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
